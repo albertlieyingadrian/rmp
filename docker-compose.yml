@@ -1,0 +1,10 @@
+version: "1"
+services:
+  dev:
+    build: .
+    volumes:
+      - .:/app
+    working_dir: /app
+    command: /bin/bash
+    ports:
+      - "8888:8888"

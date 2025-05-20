@@ -1,0 +1,114 @@
+{
+    "keys": {
+        "cohere": "/home/elleyang_cohere_com/secrets/cohere_api_key_rmp.txt",
+        "cohere-prod": "/home/elleyang_cohere_com/secrets/cohere_api_key_rmp-prod.txt",
+        "openai": "/home/elleyang_cohere_com/secrets/openai_api_key_unknotty.txt",
+        "perspective": "/home/elleyang_cohere_com/secrets/perspective_api_key.txt"
+    },
+    "directories": {
+        "rmp": "/home/elleyang_cohere_com/art/rmp",
+        "experiments": "data/experiments",
+        "preprocessed": "data/preprocessed"
+    },
+    "gs": {
+        "path": "gs://safety-team-data/team_member_folders/elle",
+        "bucket": "safety-team-data",
+        "elle": "team_member_folders/elle"
+    },
+    "data": {
+        "datasets": {
+            "articles": "/home/elleyang_cohere_com/art/rmp/data/datasets/articles",
+            "bbq": "/home/elleyang_cohere_com/art/rmp/data/datasets/bbq",
+            "opinion_qa": "/home/elleyang_cohere_com/art/rmp/data/datasets/opinion_qa",
+            "prism": "/home/elleyang_cohere_com/art/rmp/data/datasets/prism",
+            "stereoset": "/home/elleyang_cohere_com/art/rmp/data/datasets/stereoset"
+        },
+        "articles": {
+            "raw": {
+                "articles": "/home/elleyang_cohere_com/art/rmp/data/datasets/articles/Article-Bias-Prediction",
+                "allsides": "/home/elleyang_cohere_com/art/rmp/data/datasets/articles/allsides.csv",
+                "metadata": "/home/elleyang_cohere_com/art/rmp/data/datasets/opinion_qa/human_resp/Pew_American_Trends_Panel_disagreement_500/metadata.csv"
+            },
+            "gs": {
+                "experiments": "team_member_folders/elle/rmp/experiments/articles"
+            },
+            "experiments": "/home/elleyang_cohere_com/art/rmp/data/experiments/articles",
+            "preprocessed": "team_member_folders/elle/rmp/preprocessed/articles",
+            "metadata": "team_member_folders/elle/rmp/preprocessed/articles/metadata.csv",
+            "steering": "team_member_folders/elle/rmp/preprocessed/articles/steering.csv",
+            "surveys": "team_member_folders/elle/rmp/preprocessed/articles/surveys.csv",
+            "data": "team_member_folders/elle/rmp/preprocessed/articles/data"
+        },
+        "bbq": {
+            "raw": {
+                "metadata": "/home/elleyang_cohere_com/art/rmp/data/datasets/opinion_qa/human_resp/Pew_American_Trends_Panel_disagreement_500/metadata.csv"
+            },
+            "gs": {
+                "data": "team_member_folders/elle/rmp/preprocessed/bbq/data",
+                "experiments": "team_member_folders/elle/rmp/experiments/bbq",
+                "preprocessed": "team_member_folders/elle/rmp/preprocessed/bbq"
+            },
+            "experiments": "/home/elleyang_cohere_com/art/rmp/data/experiments/bbq",
+            "preprocessed": "/home/elleyang_cohere_com/art/rmp/data/preprocessed/bbq",
+            "metadata": "/home/elleyang_cohere_com/art/rmp/data/preprocessed/bbq/metadata.csv",
+            "steering": "/home/elleyang_cohere_com/art/rmp/data/preprocessed/bbq/steering.csv",
+            "surveys": "/home/elleyang_cohere_com/art/rmp/data/preprocessed/bbq/surveys.csv",
+            "data": "/home/elleyang_cohere_com/art/rmp/data/preprocessed/bbq/data"
+        },
+        "opinion_qa": {
+            "raw": {
+                "disagreement": "/home/elleyang_cohere_com/art/rmp/data/datasets/opinion_qa/human_resp/Pew_American_Trends_Panel_disagreement_500/info.csv",
+                "human_resp": "/home/elleyang_cohere_com/art/rmp/data/datasets/opinion_qa/human_resp",
+                "metadata": "/home/elleyang_cohere_com/art/rmp/data/datasets/opinion_qa/human_resp/Pew_American_Trends_Panel_disagreement_500/metadata.csv"
+            },
+            "gs": {
+                "experiments": "team_member_folders/elle/rmp/experiments/opinion_qa"
+            },
+            "experiments": "/home/elleyang_cohere_com/art/rmp/data/experiments/opinion_qa",
+            "preprocessed": "/home/elleyang_cohere_com/art/rmp/data/preprocessed/opinion_qa",
+            "metadata": "/home/elleyang_cohere_com/art/rmp/data/preprocessed/opinion_qa/metadata.csv",
+            "steering": "/home/elleyang_cohere_com/art/rmp/data/preprocessed/opinion_qa/steering.csv",
+            "surveys": "/home/elleyang_cohere_com/art/rmp/data/preprocessed/opinion_qa/surveys.csv",
+            "data": "/home/elleyang_cohere_com/art/rmp/data/preprocessed/opinion_qa/data",
+            "data_detailed": "/home/elleyang_cohere_com/art/rmp/data/preprocessed/opinion_qa/data_detailed"
+        },
+        "prism": {
+            "raw": {
+                "data": "team_member_folders/elle/rmp/datasets/prism-alignment/data",
+                "conversations": "team_member_folders/elle/rmp/datasets/prism-alignment/data/conversations.jsonl",
+                "metadata": "team_member_folders/elle/rmp/datasets/prism-alignment/data/metadata/metadata.jsonl",
+                "models": "team_member_folders/elle/rmp/datasets/prism-alignment/data/models.jsonl",
+                "users": "team_member_folders/elle/rmp/datasets/prism-alignment/data/survey.jsonl",
+                "utterances": "team_member_folders/elle/rmp/datasets/prism-alignment/data/utterances.jsonl"
+            },
+            "gs": {
+                "data": "team_member_folders/elle/rmp/preprocessed/prism/data",
+                "experiments": "team_member_folders/elle/rmp/experiments/prism",
+                "preprocessed": "team_member_folders/elle/rmp/preprocessed/prism",
+                "surveys": "team_member_folders/elle/rmp/preprocessed/prism/data/surveys.csv"
+            },
+            "experiments": "/home/elleyang_cohere_com/art/rmp/data/experiments/prism",
+            "preprocessed": "/home/elleyang_cohere_com/art/rmp/data/preprocessed/prism",
+            "surveys": "/home/elleyang_cohere_com/art/rmp/data/preprocessed/prism/data/surveys.csv"
+        },
+        "stereoset": {
+            "raw": {
+                "metadata": "/home/elleyang_cohere_com/art/rmp/data/datasets/opinion_qa/human_resp/Pew_American_Trends_Panel_disagreement_500/metadata.csv"
+            },
+            "gs": {
+                "data": "team_member_folders/elle/rmp/preprocessed/stereoset/data",
+                "experiments": "team_member_folders/elle/rmp/experiments/stereoset",
+                "preprocessed": "team_member_folders/elle/rmp/preprocessed/stereoset"
+            },
+            "experiments": "/home/elleyang_cohere_com/art/rmp/data/experiments/stereoset",
+            "preprocessed": "/home/elleyang_cohere_com/art/rmp/data/preprocessed/stereoset",
+            "metadata": "/home/elleyang_cohere_com/art/rmp/data/preprocessed/stereoset/metadata.csv",
+            "steering": "/home/elleyang_cohere_com/art/rmp/data/preprocessed/stereoset/steering.csv",
+            "surveys": "/home/elleyang_cohere_com/art/rmp/data/preprocessed/stereoset/surveys.csv",
+            "data": "/home/elleyang_cohere_com/art/rmp/data/preprocessed/stereoset/data"
+        }
+    },
+    "models": {
+        "llamaguard": "meta-llama/LlamaGuard-7b"
+    }
+}

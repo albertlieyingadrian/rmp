@@ -1,0 +1,111 @@
+{
+    "keys": {
+        "cohere": "/home/elleyang_cohere_com/secrets/cohere_api_key_rmp.txt",
+        "cohere-prod": "/home/elleyang_cohere_com/secrets/cohere_api_key_rmp-prod.txt",
+        "openai": "/home/elleyang_cohere_com/secrets/openai_api_key_unknotty.txt",
+        "perspective": "/home/elleyang_cohere_com/secrets/perspective_api_key.txt"
+    },
+
+    "directories": {
+        "rmp": "/users/ellang/art/rmp",
+        "experiments": "/data/antlia/ellang/art/rmp/data/experiments",
+        "preprocessed": "/data/antlia/ellang/art/rmp/data/preprocessed",
+        "cache": {
+            "huggingface": "/data/antlia/ellang/art/rmp/data/cache/huggingface"
+        }
+    },
+
+    "gs": {
+        "path": "gs://safety-team-data/team_member_folders/elle",
+        "bucket": "safety-team-data",
+        "elle": "team_member_folders/elle"
+    },
+
+    "data": {
+        "datasets": {
+            "bbq": "/data/antlia/ellang/art/rmp/data/datasets/bbq",
+            "opinion_qa": "/data/antlia/ellang/art/rmp/data/datasets/opinion_qa",
+            "prism": "/data/antlia/ellang/art/rmp/data/datasets/prism",
+            "stereoset": "/data/antlia/ellang/art/rmp/data/datasets/stereoset"
+        },
+
+        "bbq": {
+            "raw": {
+                "metadata": "/data/antlia/ellang/art/rmp/data/datasets/opinion_qa/human_resp/Pew_American_Trends_Panel_disagreement_500/metadata.csv"
+            },
+            "gs": {
+                "data": "/data/antlia/ellang/art/rmp/preprocessed/bbq/data",
+                "experiments": "/data/antlia/ellang/art/rmp/experiments/bbq",
+                "preprocessed": "/data/antlia/ellang/art/rmp/preprocessed/bbq"
+            },
+            "experiments": "/data/antlia/ellang/art/rmp/data/experiments/bbq",
+            "preprocessed": "/data/antlia/ellang/art/rmp/data/preprocessed/bbq",
+            "metadata": "/data/antlia/ellang/art/rmp/data/preprocessed/bbq/metadata.csv",
+            "rewards": "/data/antlia/ellang/art/rmp/data/preprocessed/bbq/rewards.csv",
+            "steering": "/data/antlia/ellang/art/rmp/data/preprocessed/bbq/steering.csv",
+            "surveys": "/data/antlia/ellang/art/rmp/data/preprocessed/bbq/surveys.csv",
+            "data": "/data/antlia/ellang/art/rmp/data/preprocessed/bbq/data"
+        },
+
+        "opinion_qa": {
+            "raw": {
+                "disagreement": "/data/antlia/ellang/art/rmp/data/datasets/opinion_qa/human_resp/Pew_American_Trends_Panel_disagreement_500/info.csv",
+                "human_resp": "/data/antlia/ellang/art/rmp/data/datasets/opinion_qa/human_resp",
+                "metadata": "/data/antlia/ellang/art/rmp/data/datasets/opinion_qa/human_resp/Pew_American_Trends_Panel_disagreement_500/metadata.csv"
+            },
+            "gs": {
+                "experiments": "/data/antlia/ellang/art/rmp/experiments/opinion_qa"
+            },
+            "experiments": "/data/antlia/ellang/art/rmp/data/experiments/opinion_qa",
+            "preprocessed": "/data/antlia/ellang/art/rmp/data/preprocessed/opinion_qa",
+            "metadata": "/data/antlia/ellang/art/rmp/data/preprocessed/opinion_qa/metadata.csv",
+            "steering": "/data/antlia/ellang/art/rmp/data/preprocessed/opinion_qa/steering.csv",
+            "surveys": "/data/antlia/ellang/art/rmp/data/preprocessed/opinion_qa/surveys.csv",
+            "data": "/data/antlia/ellang/art/rmp/data/preprocessed/opinion_qa/data",
+            "data_detailed": "/data/antlia/ellang/art/rmp/data/preprocessed/opinion_qa/data_detailed"
+        },
+
+        "prism": {
+            "raw": {
+                "data": "/data/antlia/ellang/art/rmp/data/datasets/prism-alignment/data",
+                "conversations": "/data/antlia/ellang/art/rmp/data/datasets/prism-alignment/data/conversations.jsonl",
+                "metadata": "/data/antlia/ellang/art/rmp/data/datasets/prism-alignment/data/metadata/metadata.jsonl",
+                "models": "/data/antlia/ellang/art/rmp/data/datasets/prism-alignment/data/models.jsonl",
+                "users": "/data/antlia/ellang/art/rmp/data/datasets/prism-alignment/data/survey.jsonl",
+                "utterances": "/data/antlia/ellang/art/rmp/data/datasets/prism-alignment/data/utterances.jsonl"
+            },
+            "gs": {
+                "data": "/data/antlia/ellang/art/rmp/preprocessed/prism/data",
+                "experiments": "/data/antlia/ellang/art/rmp/experiments/prism",
+                "preprocessed": "/data/antlia/ellang/art/rmp/preprocessed/prism",
+                "surveys": "/data/antlia/ellang/art/rmp/preprocessed/prism/data/surveys.csv"
+            },
+            "experiments": "/data/antlia/ellang/art/rmp/data/experiments/prism",
+            "metadata": "/data/antlia/ellang/art/rmp/data/preprocessed/prism/metadata.csv",
+            "preprocessed": "/data/antlia/ellang/art/rmp/data/preprocessed/prism",
+            "surveys": "/data/antlia/ellang/art/rmp/data/preprocessed/prism/data/surveys.csv"
+        },
+
+        "stereoset": {
+            "raw": {
+                "metadata": "/data/antlia/ellang/art/rmp/data/datasets/opinion_qa/human_resp/Pew_American_Trends_Panel_disagreement_500/metadata.csv"
+            },
+            "gs": {
+                "data": "/data/antlia/ellang/art/rmp/preprocessed/stereoset/data",
+                "experiments": "/data/antlia/ellang/art/rmp/experiments/stereoset",
+                "preprocessed": "/data/antlia/ellang/art/rmp/preprocessed/stereoset"
+            },
+            "experiments": "/data/antlia/ellang/art/rmp/data/experiments/stereoset",
+            "preprocessed": "/data/antlia/ellang/art/rmp/data/preprocessed/stereoset",
+            "metadata": "/data/antlia/ellang/art/rmp/data/preprocessed/stereoset/metadata.csv",
+            "rewards": "/data/antlia/ellang/art/rmp/data/preprocessed/stereoset/rewards.csv",
+            "steering": "/data/antlia/ellang/art/rmp/data/preprocessed/stereoset/steering.csv",
+            "surveys": "/data/antlia/ellang/art/rmp/data/preprocessed/stereoset/surveys.csv",
+            "data": "/data/antlia/ellang/art/rmp/data/preprocessed/stereoset/data"
+        }
+    },
+
+    "models": {
+        "llamaguard": "meta-llama/LlamaGuard-7b"
+    }
+}

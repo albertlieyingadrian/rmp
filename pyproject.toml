@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.poetry]
+name = "rmp"
+version = "0.0.1"
+authors = ["Elle Michelle Yang"]
+description = "rmp"
+
+[tool.poetry.dependencies]
+python = "^3.8,<3.11"
+bee = {version = "^0.14.2", source = "cohere-py"}
+statsmodels = "^0.14.1"
+cohere = "^4.48"
+huggingface-hub = "^0.20.3"
+sentence-transformers = "^2.3.1"
+
+[[tool.poetry.source]]
+name = "cohere-py"
+url = "https://us-central1-python.pkg.dev/cohere-artifacts/cohere-py/simple/"
+priority = "supplemental"
+
+[project]
+name = "rmp"
+version = "0.0.1"
+authors = [
+    { name="Elle Michelle Yang", email="elleyang@cohere.com" },
+]
+description = "ladd"
+readme = "README.md"
+requires-python = ">=3.10.11"
+classifiers = [
+    "Programming Language :: Python :: 3.10",
+    "Operating System :: OS Independent",
+]
