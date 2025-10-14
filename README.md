@@ -1,5 +1,8 @@
 # Reward Model Personalities: Whose Opinions Do Reward Models Reward?
 
+Paper: ("Reward Model Personalities: Whose Opinions Do Reward Models Reward")[https://arxiv.org/abs/2510.06391]
+
+
 ## Installation
 
 Run the following to create the relevant folders:
