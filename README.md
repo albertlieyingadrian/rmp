@@ -1,6 +1,6 @@
 # Reward Model Personalities: Whose Opinions Do Reward Models Reward?
 
-Paper: ("Reward Model Personalities: Whose Opinions Do Reward Models Reward")[https://arxiv.org/abs/2510.06391]
+Paper: ["Reward Model Personalities: Whose Opinions Do Reward Models Reward"](https://arxiv.org/abs/2510.06391)
 
 
 ## Installation
